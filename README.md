@@ -1,3 +1,5 @@
+[![ImagineArt Top 3 Legend](https://oss.imagine.art/badge/saadhtiwana.svg)](https://oss.imagine.art/cert/IA-2026-T50-DB58A80A)
+
 ## Stack
 **Development**  
 ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
@@ -37,5 +39,3 @@
 [![Email](https://img.shields.io/badge/-Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:saadhayat799@gmail.com)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=saadhtiwana&style=flat-square&color=blue)
-
-
