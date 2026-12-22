@@ -1,5 +1,3 @@
-[![ImagineArt Top 3 Legend](https://oss.imagine.art/badge/saadhtiwana.svg)](https://oss.imagine.art/cert/IA-2026-T50-DB58A80A)
-
 ## Stack
 **Development**  
 ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
